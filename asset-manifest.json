@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MY___CV/static/css/main.c5e71155.css",
+    "main.js": "/MY___CV/static/js/main.bad8a802.js",
+    "index.html": "/MY___CV/index.html",
+    "main.c5e71155.css.map": "/MY___CV/static/css/main.c5e71155.css.map",
+    "main.bad8a802.js.map": "/MY___CV/static/js/main.bad8a802.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c5e71155.css",
+    "static/js/main.bad8a802.js"
+  ]
+}
